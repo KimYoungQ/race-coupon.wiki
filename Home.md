@@ -1,5 +1,8 @@
 
 ## 쿠폰 발급 시퀀스
+- [쿠폰 발급 시퀀스] (https://github.com/KimYoungQ/race-coupon/wiki/%EC%BF%A0%ED%8F%B0-%EB%B0%9C%EC%8A%B5-%EC%8B%9C%ED%80%80%EC%8A%A4)
+
+<br>
 
 ## 트러블슈팅 & 회고
 - [동시성 문제 해결 전략 - 비관적 락](https://complete-hurricane-1d5.notion.site/394eca6f192b800f8c2ad27ab4e914a0?source=copy_link)
@@ -8,5 +11,4 @@
 - [멀티모듈 분리 + Kafka 프로듀서·컨슈머 튜닝으로 처리량 개선](https://complete-hurricane-1d5.notion.site/Kafka-39eeca6f192b81d0babec4c18be91e00?source=copy_link)
 - [OCP를 지키는 쿠폰 할인 설계 — 전략·데코레이터 패턴 적용](https://app.notion.com/p/OCP-3a1eca6f192b8117abdad904b7645a78?source=copy_link)
 
-<br>
 <br>
