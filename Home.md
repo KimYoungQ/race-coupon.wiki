@@ -1,6 +1,6 @@
 # race coupon
 ### Usecase
-- [Usecase](https://github.com/KimYoungQ/race-coupon/wiki#%EC%9C%A0%EC%A6%88-%EC%BC%80%EC%9D%B4%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
+- [Usecase](https://github.com/KimYoungQ/race-coupon/wiki/Usecase)
 
 <br>
 
