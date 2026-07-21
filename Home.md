@@ -1,4 +1,6 @@
 
+## 쿠폰 발급 시퀀스
+
 ## 트러블슈팅 & 회고
 - [동시성 문제 해결 전략 - 비관적 락](https://complete-hurricane-1d5.notion.site/394eca6f192b800f8c2ad27ab4e914a0?source=copy_link)
 - [동시성 문제 해결 전략 - Redis](https://complete-hurricane-1d5.notion.site/Redis-394eca6f192b809bac89d908a81b36c8?source=copy_link)
