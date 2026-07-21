@@ -10,7 +10,7 @@
 <br>
 
 ### 쿠폰 발급 시퀀스
-- [쿠폰 발급 시퀀스](https://github.com/KimYoungQ/race-coupon/wiki/%EC%BF%A0%ED%8F%B0-%EB%B0%9C%EC%8A%B5-%EC%8B%9C%ED%80%80%EC%8A%A4)
+- [쿠폰 발급 시퀀스](https://github.com/KimYoungQ/race-coupon/wiki/%EC%BF%A0%ED%8F%B0-%EB%B0%9C%EA%B8%89-%EC%8B%9C%ED%80%80%EC%8A%A4)
 
 <br>
 
