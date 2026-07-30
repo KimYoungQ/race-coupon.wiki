@@ -27,4 +27,4 @@
 - [OCP를 지키는 쿠폰 할인 설계 — 전략·데코레이터 패턴 적용](https://app.notion.com/p/OCP-3a1eca6f192b8117abdad904b7645a78?source=copy_link)
 - [MSA - Security 적용기](https://app.notion.com/p/MSA-1-2-3a8eca6f192b8124818cd14fdc508ca1?source=copy_link)
 - [주문 - Saga Orchestration 및 Outbox 패턴](https://app.notion.com/p/Saga-Orchestration-Outbox-3adeca6f192b81e1975cce2767184020?source=copy_link)
-- [Outbox·Kafka 환경에서 Jaeger 관측 설계]()
+- [Outbox·Kafka 환경에서 Jaeger 관측 설계](https://github.com/KimYoungQ/race-coupon/wiki/Outbox%C2%B7Kafka-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-Jaeger-%EA%B4%80%EC%B8%A1-%EC%84%A4%EA%B3%84)
