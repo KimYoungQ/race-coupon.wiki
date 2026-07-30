@@ -2,7 +2,7 @@
 ### Usecase
 - [Usecase](https://github.com/KimYoungQ/race-coupon/wiki/Usecase)
 
-<br>
+
 
 ### ERD
 - [ERD](https://github.com/KimYoungQ/race-coupon/wiki/ERD)
@@ -28,3 +28,4 @@
 - [MSA - Security 적용기](https://app.notion.com/p/MSA-1-2-3a8eca6f192b8124818cd14fdc508ca1?source=copy_link)
 - [주문 - Saga Orchestration 및 Outbox 패턴](https://app.notion.com/p/Saga-Orchestration-Outbox-3adeca6f192b81e1975cce2767184020?source=copy_link)
 <br>
+- [Outbox·Kafka 환경에서 Jaeger 관측 설계()]
