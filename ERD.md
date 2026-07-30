@@ -1,4 +1,4 @@
-[erd](https://app.notion.com/p/ERD-3adeca6f192b8024a623cc61c9519518?source=copy_link)
+[ERD](https://app.notion.com/p/ERD-3adeca6f192b8024a623cc61c9519518?source=copy_link)
 
 ### order-service
 <img width="1732" height="510" alt="image" src="https://github.com/user-attachments/assets/00c99f54-dfd8-427f-b34a-dd8f32a2470d" />
