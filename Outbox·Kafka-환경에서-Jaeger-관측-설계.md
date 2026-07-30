@@ -1,1 +1,0 @@
-[Outbox·Kafka 환경에서 Jaeger 관측 설계](https://app.notion.com/p/Outbox-Kafka-Jaeger-3adeca6f192b8196afa1caca9eaabb41?source=copy_link)
