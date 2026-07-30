@@ -14,7 +14,7 @@
 
 <br>
 
-### 주문 saga의 처리와 보상 흐름
+### 주문 saga의 정상 처리와 보상 흐름
 - [주문 saga의 처리와 보상 흐름](https://github.com/KimYoungQ/race-coupon/wiki/%EC%A3%BC%EB%AC%B8-saga%EC%9D%98-%EC%B2%98%EB%A6%AC%EC%99%80-%EB%B3%B4%EC%83%81-%ED%9D%90%EB%A6%84) 
 
 <br>
