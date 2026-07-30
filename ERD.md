@@ -3,8 +3,7 @@
 
 
 ### coupon-service
-<img width="1096" height="936" alt="image" src="https://github.com/user-attachments/assets/a8db98b5-d00f-4ad9-baae-2809d5660965" />
-
+<img width="1091" height="905" alt="image" src="https://github.com/user-attachments/assets/19f67eb3-c3e1-4d7b-bdf9-6a5614af93ac" />
 
 ### produce-service
 <img width="1176" height="907" alt="image" src="https://github.com/user-attachments/assets/1d93f501-9c2e-4534-8a46-ee48dd7b5b96" />
