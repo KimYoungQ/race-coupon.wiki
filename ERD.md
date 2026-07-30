@@ -1,5 +1,5 @@
 ### order-service
-<img width="1732" height="710" alt="image" src="https://github.com/user-attachments/assets/00c99f54-dfd8-427f-b34a-dd8f32a2470d" />
+<img width="1732" height="510" alt="image" src="https://github.com/user-attachments/assets/00c99f54-dfd8-427f-b34a-dd8f32a2470d" />
 
 
 ### coupon-service
