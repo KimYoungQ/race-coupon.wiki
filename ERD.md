@@ -11,7 +11,7 @@
 <br>
 
 ### produce-service
-<img width="676" height="407" alt="image" src="https://github.com/user-attachments/assets/1d93f501-9c2e-4534-8a46-ee48dd7b5b96" />
+<img width="576" height="407" alt="image" src="https://github.com/user-attachments/assets/1d93f501-9c2e-4534-8a46-ee48dd7b5b96" />
 
 <br>
 
