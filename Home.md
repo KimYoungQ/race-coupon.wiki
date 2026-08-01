@@ -21,7 +21,6 @@
 
 ### 트러블슈팅 & 회고
 - [동시성 문제 해결 전략 - Lua 스크립트와 Kafka]()
-
 - [OCP를 지키는 쿠폰 할인 설계 — 전략·데코레이터 패턴 적용](https://app.notion.com/p/OCP-3a1eca6f192b8117abdad904b7645a78?source=copy_link)
 - [MSA - Security 적용기](https://app.notion.com/p/MSA-1-2-3a8eca6f192b8124818cd14fdc508ca1?source=copy_link)
 - [주문 - Saga Orchestration 및 Outbox 패턴](https://app.notion.com/p/Saga-Orchestration-Outbox-3adeca6f192b81e1975cce2767184020?source=copy_link)
