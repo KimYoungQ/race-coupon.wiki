@@ -25,3 +25,4 @@
 - [MSA - Security 적용기](https://app.notion.com/p/MSA-1-2-3a8eca6f192b8124818cd14fdc508ca1?source=copy_link)
 - [주문 - Saga Orchestration 및 Outbox 패턴](https://app.notion.com/p/Saga-Orchestration-Outbox-3adeca6f192b81e1975cce2767184020?source=copy_link)
 - [Outbox·Kafka 환경에서 Jaeger 관측 설계](https://app.notion.com/p/Outbox-Kafka-Jaeger-3adeca6f192b8196afa1caca9eaabb41?source=copy_link)
+- [클라우드 배포 한계와 개선 방향](https://app.notion.com/p/3b0eca6f192b810cb38dfc3aa91ab492?source=copy_link) 
