@@ -1,9 +1,5 @@
 # race coupon
 
-### swagger
-- [http://racecoupon-yg.shop/swagger-ui.html](http://racecoupon-yg.shop/swagger-ui.html) 
-
-
 ### Usecase
 - [Usecase](https://github.com/KimYoungQ/race-coupon/wiki/Usecase)
 
